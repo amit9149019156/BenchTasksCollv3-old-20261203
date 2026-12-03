@@ -1,0 +1,25 @@
+{
+  "task": "adaptive-station",
+  "records": [
+    {
+      "id": 1,
+      "value": 7
+    },
+    {
+      "id": 2,
+      "value": 1
+    },
+    {
+      "id": 3,
+      "value": 8
+    },
+    {
+      "id": 4,
+      "value": 2
+    },
+    {
+      "id": 5,
+      "value": 9
+    }
+  ]
+}
