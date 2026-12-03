@@ -1,0 +1,1730 @@
+[
+  {
+    "task": "survey-lint",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "cfbdfae037e8"
+  },
+  {
+    "task": "search-console",
+    "implementor": "vera-dev",
+    "branch": "dev/vera-dev",
+    "commit": "015cf04b7055"
+  },
+  {
+    "task": "ledger-engine-beta",
+    "implementor": "sana-dev",
+    "branch": "dev/sana-dev",
+    "commit": "64df18bec6cf"
+  },
+  {
+    "task": "beacon-client-delta",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "9cf47b3ee91b"
+  },
+  {
+    "task": "audit-daemon",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "040a67676def"
+  },
+  {
+    "task": "digest-panel",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "68b763c5a242"
+  },
+  {
+    "task": "ranking-validator-pro",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "af559b1ce5e1"
+  },
+  {
+    "task": "signal-portal",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "d11a708b264a"
+  },
+  {
+    "task": "mapper-client-200",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "680d6b120157"
+  },
+  {
+    "task": "upload-stack",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "08037be36710"
+  },
+  {
+    "task": "backup-dashboard-202",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "b8ee5a19a76e"
+  },
+  {
+    "task": "workflow-stream",
+    "implementor": "sol-dev",
+    "branch": "dev/sol-dev",
+    "commit": "b4df5e85e30b"
+  },
+  {
+    "task": "cache-manager-plus",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "b12d0623b3ac"
+  },
+  {
+    "task": "audit-agent-edge",
+    "implementor": "xena-dev",
+    "branch": "dev/xena-dev",
+    "commit": "5d68242cc122"
+  },
+  {
+    "task": "session-panel",
+    "implementor": "zhaochen",
+    "branch": "dev/zhaochen",
+    "commit": "361d808645fd"
+  },
+  {
+    "task": "gateway-station-pro",
+    "implementor": "tess-dev",
+    "branch": "dev/tess-dev",
+    "commit": "552d6ed3833b"
+  },
+  {
+    "task": "report-hub",
+    "implementor": "wade-dev",
+    "branch": "dev/wade-dev",
+    "commit": "6a05ca392283"
+  },
+  {
+    "task": "helper-lint-core",
+    "implementor": "zane-dev",
+    "branch": "dev/zane-dev",
+    "commit": "850606bb2c67"
+  },
+  {
+    "task": "cache-hub",
+    "implementor": "dora-dev",
+    "branch": "dev/dora-dev",
+    "commit": "70f0e1023529"
+  },
+  {
+    "task": "mapper-gallery-alpha",
+    "implementor": "haoze",
+    "branch": "dev/haoze",
+    "commit": "f706385fe84b"
+  },
+  {
+    "task": "parser-client",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "daae0b071910"
+  },
+  {
+    "task": "search-sorter-delta",
+    "implementor": "ines-dev",
+    "branch": "dev/ines-dev",
+    "commit": "89b689b0e4a4"
+  },
+  {
+    "task": "token-station-214",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "2b4a90b3ae8d"
+  },
+  {
+    "task": "bridge-stream-pro",
+    "implementor": "xena-dev",
+    "branch": "dev/xena-dev",
+    "commit": "c7f7c2d4970f"
+  },
+  {
+    "task": "cache-queue",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "cf3a0c7447d4"
+  },
+  {
+    "task": "signal-worker",
+    "implementor": "wenshuo-dev",
+    "branch": "dev/wenshuo-dev",
+    "commit": "9364a4f34932"
+  },
+  {
+    "task": "roster-printer",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "b523c7dfb880"
+  },
+  {
+    "task": "catalog-suite",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "5e07f109cfc2"
+  },
+  {
+    "task": "audit-printer-pro",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "c03ed18d0383"
+  },
+  {
+    "task": "signal-studio",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "3bc5973e2679"
+  },
+  {
+    "task": "asset-monitor-beta",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "8956a0cda5d4"
+  },
+  {
+    "task": "billing-pipeline-omega",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "b2c60873e91a"
+  },
+  {
+    "task": "ledger-agent",
+    "implementor": "bora-dev",
+    "branch": "dev/bora-dev",
+    "commit": "f7748e762cca"
+  },
+  {
+    "task": "loader-dashboard-delta",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "d2d43f42c088"
+  },
+  {
+    "task": "token-manager-beta",
+    "implementor": "wade-dev",
+    "branch": "dev/wade-dev",
+    "commit": "9739da9e4404"
+  },
+  {
+    "task": "report-widget",
+    "implementor": "umar-dev",
+    "branch": "dev/umar-dev",
+    "commit": "cdd99fc229d4"
+  },
+  {
+    "task": "token-catalog",
+    "implementor": "tess-dev",
+    "branch": "dev/tess-dev",
+    "commit": "196fd67898d4"
+  },
+  {
+    "task": "roster-bundle-gamma",
+    "implementor": "abel-dev",
+    "branch": "dev/abel-dev",
+    "commit": "84392af9e933"
+  },
+  {
+    "task": "gateway-hub",
+    "implementor": "umar-dev",
+    "branch": "dev/umar-dev",
+    "commit": "a5b6b82d910e"
+  },
+  {
+    "task": "ranking-stream",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "af5e5fd3656f"
+  },
+  {
+    "task": "backup-bridge-beta",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "0d3b4181b2c5"
+  },
+  {
+    "task": "roster-harness",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "b0c4c3c00f8a"
+  },
+  {
+    "task": "scanner-vault-alpha",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "91b67a4ae975"
+  },
+  {
+    "task": "catalog-lab-pro",
+    "implementor": "bora-dev",
+    "branch": "dev/bora-dev",
+    "commit": "afdc9e372048"
+  },
+  {
+    "task": "gateway-console",
+    "implementor": "vera-dev",
+    "branch": "dev/vera-dev",
+    "commit": "fb0c1f05ac9a"
+  },
+  {
+    "task": "session-studio-plus",
+    "implementor": "haoze",
+    "branch": "dev/haoze",
+    "commit": "66dc8ab0726e"
+  },
+  {
+    "task": "badge-bundle-gamma",
+    "implementor": "abel-dev",
+    "branch": "dev/abel-dev",
+    "commit": "eece33e0a65a"
+  },
+  {
+    "task": "export-editor",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "f7190e4e8bb1"
+  },
+  {
+    "task": "cache-worker-plus",
+    "implementor": "fan-dev",
+    "branch": "dev/fan-dev",
+    "commit": "d7acea36998b"
+  },
+  {
+    "task": "billing-writer",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "8d5cdd9868d3"
+  },
+  {
+    "task": "snapshot-bundle",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "fc3ccdc33072"
+  },
+  {
+    "task": "filter-portal",
+    "implementor": "zane-dev",
+    "branch": "dev/zane-dev",
+    "commit": "d9349bf01664"
+  },
+  {
+    "task": "workflow-watch-core",
+    "implementor": "wenshuo-dev",
+    "branch": "dev/wenshuo-dev",
+    "commit": "774e61e12582"
+  },
+  {
+    "task": "parser-indexer-omega",
+    "implementor": "xena-dev",
+    "branch": "dev/xena-dev",
+    "commit": "89c9f48df0a5"
+  },
+  {
+    "task": "watcher-monitor-delta",
+    "implementor": "omar-dev",
+    "branch": "dev/omar-dev",
+    "commit": "c41310aeeb8a"
+  },
+  {
+    "task": "scrub-console-core",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "f55ee1457010"
+  },
+  {
+    "task": "form-renderer",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "c76538f14231"
+  },
+  {
+    "task": "pixel-matrix-lite",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "552ece4efd15"
+  },
+  {
+    "task": "badge-toolkit",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "36cdc78062cb"
+  },
+  {
+    "task": "bridge-harness",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "9913cb493d75"
+  },
+  {
+    "task": "profile-pipeline-omega",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "802d9279a1a7"
+  },
+  {
+    "task": "queue-portal",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "9e5a015c8a35"
+  },
+  {
+    "task": "form-agent",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "2cba021be36d"
+  },
+  {
+    "task": "ledger-sorter",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "0a24eeb7a206"
+  },
+  {
+    "task": "queue-hub",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "be407a9780ea"
+  },
+  {
+    "task": "signal-portal-gamma",
+    "implementor": "lin-dev",
+    "branch": "dev/lin-dev",
+    "commit": "71b93adf1ae2"
+  },
+  {
+    "task": "watcher-agent",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "30c2a5a5dad7"
+  },
+  {
+    "task": "cleaner-indexer",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "1be67e2d16ef"
+  },
+  {
+    "task": "export-harness-plus",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "c1e7eb285280"
+  },
+  {
+    "task": "renderer-renderer",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "05377ddd6b51"
+  },
+  {
+    "task": "cache-engine-lite",
+    "implementor": "pia-dev",
+    "branch": "dev/pia-dev",
+    "commit": "d6daea998730"
+  },
+  {
+    "task": "helper-sync",
+    "implementor": "abel-dev",
+    "branch": "dev/abel-dev",
+    "commit": "5c938231bf63"
+  },
+  {
+    "task": "badge-stream-264",
+    "implementor": "dora-dev",
+    "branch": "dev/dora-dev",
+    "commit": "08b5ba4f0290"
+  },
+  {
+    "task": "cleaner-table",
+    "implementor": "zane-dev",
+    "branch": "dev/zane-dev",
+    "commit": "3f1f4a4b077d"
+  },
+  {
+    "task": "digest-portal-beta",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "35dbfa2a356e"
+  },
+  {
+    "task": "booking-gallery",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "c54cd658ea52"
+  },
+  {
+    "task": "schema-stack",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "5f510b405109"
+  },
+  {
+    "task": "schema-manager-gamma",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "ad2dd3c25d9e"
+  },
+  {
+    "task": "upload-service",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "e5f26ca79304"
+  },
+  {
+    "task": "renderer-validator",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "2fae80dbaa2f"
+  },
+  {
+    "task": "renderer-harness",
+    "implementor": "lin-dev",
+    "branch": "dev/lin-dev",
+    "commit": "954fd369293f"
+  },
+  {
+    "task": "queue-gallery",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "7eca95f07e11"
+  },
+  {
+    "task": "loader-vault-alpha",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "a933a8eb947b"
+  },
+  {
+    "task": "asset-sorter",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "083e00dc5520"
+  },
+  {
+    "task": "form-widget-alpha",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "0f6737008f57"
+  },
+  {
+    "task": "roster-hub-alpha",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "b49702f3f498"
+  },
+  {
+    "task": "notify-dashboard-plus",
+    "implementor": "bora-dev",
+    "branch": "dev/bora-dev",
+    "commit": "41ba6c3f6ade"
+  },
+  {
+    "task": "bridge-pipeline-delta",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "fe686709bc05"
+  },
+  {
+    "task": "snapshot-table",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "57a019972f77"
+  },
+  {
+    "task": "backup-editor",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "c66264898797"
+  },
+  {
+    "task": "scanner-lab-pro",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "6465e508250d"
+  },
+  {
+    "task": "invoice-engine",
+    "implementor": "gus-dev",
+    "branch": "dev/gus-dev",
+    "commit": "e715341e54fd"
+  },
+  {
+    "task": "metric-watch-core",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "f7a77b9b5542"
+  },
+  {
+    "task": "schema-panel-pro",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "6f49ac082654"
+  },
+  {
+    "task": "report-viewer-delta",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "20806cae5116"
+  },
+  {
+    "task": "parser-writer",
+    "implementor": "pia-dev",
+    "branch": "dev/pia-dev",
+    "commit": "d58847fe57b2"
+  },
+  {
+    "task": "renderer-service-plus",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "3997959d4f9f"
+  },
+  {
+    "task": "audit-catalog",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "4e1fd3109349"
+  },
+  {
+    "task": "roster-console",
+    "implementor": "lin-dev",
+    "branch": "dev/lin-dev",
+    "commit": "45dd5833a4f3"
+  },
+  {
+    "task": "coupon-toolkit-lite",
+    "implementor": "gus-dev",
+    "branch": "dev/gus-dev",
+    "commit": "c8a4edf3a278"
+  },
+  {
+    "task": "schema-lint",
+    "implementor": "zhaochen",
+    "branch": "dev/zhaochen",
+    "commit": "3850b10e7a86"
+  },
+  {
+    "task": "editor-queue-gamma",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "cd5da86969a6"
+  },
+  {
+    "task": "audit-service",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "40c7b261e7db"
+  },
+  {
+    "task": "parser-table",
+    "implementor": "wade-dev",
+    "branch": "dev/wade-dev",
+    "commit": "81d2d4453931"
+  },
+  {
+    "task": "audit-writer",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "f10860f2ee83"
+  },
+  {
+    "task": "ranking-node-core",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "b6b27a7492c7"
+  },
+  {
+    "task": "renderer-renderer-298",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "c68446a8f31d"
+  },
+  {
+    "task": "pixel-widget",
+    "implementor": "sol-dev",
+    "branch": "dev/sol-dev",
+    "commit": "db8b46f680a8"
+  },
+  {
+    "task": "coupon-catalog-alpha",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "dd7c46636844"
+  },
+  {
+    "task": "loader-catalog",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "106207f7ecd1"
+  },
+  {
+    "task": "badge-harness-302",
+    "implementor": "haoze",
+    "branch": "dev/haoze",
+    "commit": "5adffe678c8a"
+  },
+  {
+    "task": "scrub-dashboard-beta",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "85c45e6f6f07"
+  },
+  {
+    "task": "upload-dashboard",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "99ee6cfc71fa"
+  },
+  {
+    "task": "report-toolkit",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "9e889666f174"
+  },
+  {
+    "task": "search-lint-alpha",
+    "implementor": "fan-dev",
+    "branch": "dev/fan-dev",
+    "commit": "f0456860a31c"
+  },
+  {
+    "task": "helper-agent",
+    "implementor": "yuzhen-dev",
+    "branch": "dev/yuzhen-dev",
+    "commit": "ee4c3c6fcad3"
+  },
+  {
+    "task": "ranking-validator-plus",
+    "implementor": "zhaochen",
+    "branch": "dev/zhaochen",
+    "commit": "d7f73a33e213"
+  },
+  {
+    "task": "booking-suite-edge",
+    "implementor": "fan-dev",
+    "branch": "dev/fan-dev",
+    "commit": "2b018943550b"
+  },
+  {
+    "task": "calendar-table-lite",
+    "implementor": "zhaochen",
+    "branch": "dev/zhaochen",
+    "commit": "1b2065872080"
+  },
+  {
+    "task": "parser-portal",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "6778450035c4"
+  },
+  {
+    "task": "badge-queue-beta",
+    "implementor": "gus-dev",
+    "branch": "dev/gus-dev",
+    "commit": "064f6f090a30"
+  },
+  {
+    "task": "beacon-scanner",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "67cd8024443a"
+  },
+  {
+    "task": "catalog-node-lite",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "1c88dc04a80b"
+  },
+  {
+    "task": "profile-rocket",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "4987ca3907e7"
+  },
+  {
+    "task": "route-sorter",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "d4edccd885a0"
+  },
+  {
+    "task": "survey-hub",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "16b99e3fc965"
+  },
+  {
+    "task": "report-lint-core",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "9c11e3845b02"
+  },
+  {
+    "task": "digest-printer",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "a3aa284ffe46"
+  },
+  {
+    "task": "route-studio-plus",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "119c6c9cb931"
+  },
+  {
+    "task": "booking-kit-plus",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "8bc10ed212fe"
+  },
+  {
+    "task": "pixel-dashboard-alpha",
+    "implementor": "vera-dev",
+    "branch": "dev/vera-dev",
+    "commit": "e51d06a37dae"
+  },
+  {
+    "task": "coupon-router",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "443c46d4c303"
+  },
+  {
+    "task": "queue-matrix-delta",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "22896b7495c0"
+  },
+  {
+    "task": "export-stack-core",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "60d869455e4a"
+  },
+  {
+    "task": "export-dashboard-beta",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "0eba7e18943a"
+  },
+  {
+    "task": "editor-adapter-327",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "5342d3dbc609"
+  },
+  {
+    "task": "badge-monitor",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "2db25c8c7fe7"
+  },
+  {
+    "task": "mapper-portal",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "4c00729929b8"
+  },
+  {
+    "task": "snapshot-suite-alpha",
+    "implementor": "umar-dev",
+    "branch": "dev/umar-dev",
+    "commit": "51b7b194e6d6"
+  },
+  {
+    "task": "digest-worker-omega",
+    "implementor": "abel-dev",
+    "branch": "dev/abel-dev",
+    "commit": "022bd0741274"
+  },
+  {
+    "task": "loader-bridge",
+    "implementor": "zhaochen",
+    "branch": "dev/zhaochen",
+    "commit": "856b1573ea7c"
+  },
+  {
+    "task": "coupon-bundle-plus",
+    "implementor": "omar-dev",
+    "branch": "dev/omar-dev",
+    "commit": "f81ac3372ee6"
+  },
+  {
+    "task": "metric-widget",
+    "implementor": "abel-dev",
+    "branch": "dev/abel-dev",
+    "commit": "cdd11681a42b"
+  },
+  {
+    "task": "ledger-queue-core",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "ca341a424b46"
+  },
+  {
+    "task": "ledger-console-omega",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "5f7e5c3fdba6"
+  },
+  {
+    "task": "invoice-rocket",
+    "implementor": "zoe-dev",
+    "branch": "dev/zoe-dev",
+    "commit": "fb93896f735f"
+  },
+  {
+    "task": "badge-writer",
+    "implementor": "tess-dev",
+    "branch": "dev/tess-dev",
+    "commit": "57b81c2269e0"
+  },
+  {
+    "task": "snapshot-sorter",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "bbd57f348af4"
+  },
+  {
+    "task": "queue-studio-edge",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "d0edc5d35ce3"
+  },
+  {
+    "task": "billing-queue",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "55c740543902"
+  },
+  {
+    "task": "filter-pipeline",
+    "implementor": "dora-dev",
+    "branch": "dev/dora-dev",
+    "commit": "f3bd63c17a0e"
+  },
+  {
+    "task": "sync-node",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "9e88707b0546"
+  },
+  {
+    "task": "editor-sync",
+    "implementor": "fan-dev",
+    "branch": "dev/fan-dev",
+    "commit": "1b690c82d0f4"
+  },
+  {
+    "task": "queue-widget",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "7f8650c6d955"
+  },
+  {
+    "task": "cache-router-alpha",
+    "implementor": "bora-dev",
+    "branch": "dev/bora-dev",
+    "commit": "97471c908505"
+  },
+  {
+    "task": "snapshot-indexer",
+    "implementor": "dora-dev",
+    "branch": "dev/dora-dev",
+    "commit": "1606abdb8e6b"
+  },
+  {
+    "task": "calendar-dashboard-gamma",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "3cc0a859158c"
+  },
+  {
+    "task": "notify-lab-edge",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "63fef292c3de"
+  },
+  {
+    "task": "helper-table-alpha",
+    "implementor": "abel-dev",
+    "branch": "dev/abel-dev",
+    "commit": "3fdb3c993c99"
+  },
+  {
+    "task": "token-bridge-beta",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "f9cde7100ee8"
+  },
+  {
+    "task": "mapper-gallery-gamma",
+    "implementor": "ines-dev",
+    "branch": "dev/ines-dev",
+    "commit": "22e8dd89ad66"
+  },
+  {
+    "task": "search-bot-beta",
+    "implementor": "ines-dev",
+    "branch": "dev/ines-dev",
+    "commit": "28420d06cbec"
+  },
+  {
+    "task": "badge-lint-alpha",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "2655c97b2092"
+  },
+  {
+    "task": "cache-catalog-lite",
+    "implementor": "lin-dev",
+    "branch": "dev/lin-dev",
+    "commit": "f865e5d125aa"
+  },
+  {
+    "task": "survey-studio",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "88098bf95b0f"
+  },
+  {
+    "task": "badge-matrix",
+    "implementor": "sana-dev",
+    "branch": "dev/sana-dev",
+    "commit": "0f44d63ce534"
+  },
+  {
+    "task": "beacon-indexer-core",
+    "implementor": "zane-dev",
+    "branch": "dev/zane-dev",
+    "commit": "bde0e237bdfa"
+  },
+  {
+    "task": "token-pipeline",
+    "implementor": "zane-dev",
+    "branch": "dev/zane-dev",
+    "commit": "7afb2d38c30f"
+  },
+  {
+    "task": "session-engine",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "2d645ee4dbb1"
+  },
+  {
+    "task": "sync-router-pro",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "79a548d3964e"
+  },
+  {
+    "task": "notify-sync-plus",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "2bda398470df"
+  },
+  {
+    "task": "digest-router",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "ac5c999f7c7b"
+  },
+  {
+    "task": "ranking-vault",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "76e6ee7f23ba"
+  },
+  {
+    "task": "bridge-manager-beta",
+    "implementor": "haoze",
+    "branch": "dev/haoze",
+    "commit": "51fb9ef2a518"
+  },
+  {
+    "task": "parser-stack-delta",
+    "implementor": "sana-dev",
+    "branch": "dev/sana-dev",
+    "commit": "f59e9b4fce30"
+  },
+  {
+    "task": "digest-stack",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "70845afe2c01"
+  },
+  {
+    "task": "backup-panel",
+    "implementor": "omar-dev",
+    "branch": "dev/omar-dev",
+    "commit": "77f22077baf0"
+  },
+  {
+    "task": "editor-scanner",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "ca8f5786fb68"
+  },
+  {
+    "task": "form-table-pro",
+    "implementor": "haoze",
+    "branch": "dev/haoze",
+    "commit": "e644ce9cc07f"
+  },
+  {
+    "task": "badge-indexer",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "398d40b939d3"
+  },
+  {
+    "task": "queue-studio",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "18d00c3a0bac"
+  },
+  {
+    "task": "booking-pipeline",
+    "implementor": "bora-dev",
+    "branch": "dev/bora-dev",
+    "commit": "702f188c8f85"
+  },
+  {
+    "task": "survey-monitor",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "5b1d003685ee"
+  },
+  {
+    "task": "queue-vault-gamma",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "254bb3310f0a"
+  },
+  {
+    "task": "backup-toolkit-core",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "2dd11d7bdcc8"
+  },
+  {
+    "task": "signal-queue",
+    "implementor": "yuzhen-dev",
+    "branch": "dev/yuzhen-dev",
+    "commit": "efa8fc3a9ab8"
+  },
+  {
+    "task": "tracker-panel-alpha",
+    "implementor": "wenshuo-dev",
+    "branch": "dev/wenshuo-dev",
+    "commit": "a4618f390e40"
+  },
+  {
+    "task": "audit-bot",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "8b3803e592c1"
+  },
+  {
+    "task": "tracker-bot-core",
+    "implementor": "xena-dev",
+    "branch": "dev/xena-dev",
+    "commit": "edbe855d9657"
+  },
+  {
+    "task": "portal-stack",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "9b789cc80823"
+  },
+  {
+    "task": "filter-scanner",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "87f6a3823c37"
+  },
+  {
+    "task": "loader-table",
+    "implementor": "fan-dev",
+    "branch": "dev/fan-dev",
+    "commit": "d3d30ab00489"
+  },
+  {
+    "task": "mapper-adapter",
+    "implementor": "ines-dev",
+    "branch": "dev/ines-dev",
+    "commit": "6fc9b7526671"
+  },
+  {
+    "task": "gateway-widget",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "0619a7f8f4b7"
+  },
+  {
+    "task": "route-panel",
+    "implementor": "zane-dev",
+    "branch": "dev/zane-dev",
+    "commit": "dea10880382b"
+  },
+  {
+    "task": "scanner-toolkit-delta",
+    "implementor": "wade-dev",
+    "branch": "dev/wade-dev",
+    "commit": "7cee1d103205"
+  },
+  {
+    "task": "snapshot-panel-pro",
+    "implementor": "zhaochen",
+    "branch": "dev/zhaochen",
+    "commit": "6b4d3493708e"
+  },
+  {
+    "task": "invoice-panel-edge",
+    "implementor": "tess-dev",
+    "branch": "dev/tess-dev",
+    "commit": "3334c0df092e"
+  },
+  {
+    "task": "search-sync",
+    "implementor": "wade-dev",
+    "branch": "dev/wade-dev",
+    "commit": "1bdd58da8a4b"
+  },
+  {
+    "task": "booking-validator",
+    "implementor": "wade-dev",
+    "branch": "dev/wade-dev",
+    "commit": "2e491ef9539d"
+  },
+  {
+    "task": "watcher-viewer-core",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "5f717effdfed"
+  },
+  {
+    "task": "snapshot-hub-alpha",
+    "implementor": "tess-dev",
+    "branch": "dev/tess-dev",
+    "commit": "ff2f0d349afb"
+  },
+  {
+    "task": "ledger-stream",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "33cf2a9f720a"
+  },
+  {
+    "task": "helper-worker-core",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "690b46ce8065"
+  },
+  {
+    "task": "coupon-service-gamma",
+    "implementor": "ines-dev",
+    "branch": "dev/ines-dev",
+    "commit": "bb6cddd9fad6"
+  },
+  {
+    "task": "form-matrix",
+    "implementor": "sana-dev",
+    "branch": "dev/sana-dev",
+    "commit": "fe27fa94a6c2"
+  },
+  {
+    "task": "digest-pipeline",
+    "implementor": "umar-dev",
+    "branch": "dev/umar-dev",
+    "commit": "47f636228c3b"
+  },
+  {
+    "task": "digest-sync",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "9f81e768388b"
+  },
+  {
+    "task": "portal-manager",
+    "implementor": "vera-dev",
+    "branch": "dev/vera-dev",
+    "commit": "272263b2c362"
+  },
+  {
+    "task": "watcher-studio-lite",
+    "implementor": "pia-dev",
+    "branch": "dev/pia-dev",
+    "commit": "ce08bfb288f6"
+  },
+  {
+    "task": "route-queue-402",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "eb6f638dde2f"
+  },
+  {
+    "task": "report-bot",
+    "implementor": "ines-dev",
+    "branch": "dev/ines-dev",
+    "commit": "1f79c0ad2b07"
+  },
+  {
+    "task": "export-viewer",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "edb31c94291b"
+  },
+  {
+    "task": "editor-matrix",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "136ea2f6ff93"
+  },
+  {
+    "task": "calendar-scanner",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "4d7f28bec37c"
+  },
+  {
+    "task": "scrub-gallery",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "e49aa9f8ff66"
+  },
+  {
+    "task": "invoice-lab",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "e5331d4bcf2e"
+  },
+  {
+    "task": "parser-harness-lite",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "164467cf470b"
+  },
+  {
+    "task": "watcher-hub",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "69cc436e585c"
+  },
+  {
+    "task": "pixel-writer-alpha",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "b4d6bd9560e4"
+  },
+  {
+    "task": "scrub-kit-core",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "9a8a8a35995e"
+  },
+  {
+    "task": "parser-scanner-core",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "01a35ad84dac"
+  },
+  {
+    "task": "cache-panel",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "937ec812ec23"
+  },
+  {
+    "task": "search-sync-alpha",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "26b9552af97e"
+  },
+  {
+    "task": "booking-bridge",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "f24b628b71bf"
+  },
+  {
+    "task": "mapper-client-417",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "9a3629763429"
+  },
+  {
+    "task": "invoice-adapter",
+    "implementor": "lin-dev",
+    "branch": "dev/lin-dev",
+    "commit": "36681f004e5d"
+  },
+  {
+    "task": "renderer-lab",
+    "implementor": "junteng_dev",
+    "branch": "dev/junteng_dev",
+    "commit": "2dad702803f2"
+  },
+  {
+    "task": "catalog-kit",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "a5c6821e9196"
+  },
+  {
+    "task": "export-writer",
+    "implementor": "eli-dev",
+    "branch": "dev/eli-dev",
+    "commit": "be63aeb5a27b"
+  },
+  {
+    "task": "audit-indexer",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "b098f33ba00b"
+  },
+  {
+    "task": "catalog-router",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "73d5a58b876d"
+  },
+  {
+    "task": "scrub-node",
+    "implementor": "gus-dev",
+    "branch": "dev/gus-dev",
+    "commit": "19267fd51c39"
+  },
+  {
+    "task": "scrub-matrix",
+    "implementor": "wade-dev",
+    "branch": "dev/wade-dev",
+    "commit": "88f6f11567ad"
+  },
+  {
+    "task": "scrub-suite-core",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "d9d71b05594e"
+  },
+  {
+    "task": "cache-gallery",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "a731fe67a57a"
+  },
+  {
+    "task": "bridge-client-alpha",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "9e3789a0bf3a"
+  },
+  {
+    "task": "audit-bot-429",
+    "implementor": "bora-dev",
+    "branch": "dev/bora-dev",
+    "commit": "bd13b4677633"
+  },
+  {
+    "task": "route-viewer",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "af644c49d9c4"
+  },
+  {
+    "task": "workflow-stream-431",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "ef034a6fee0b"
+  },
+  {
+    "task": "workflow-editor",
+    "implementor": "umar-dev",
+    "branch": "dev/umar-dev",
+    "commit": "d82c6d5baa42"
+  },
+  {
+    "task": "filter-sorter-plus",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "ea8c4d9636e1"
+  },
+  {
+    "task": "route-console-gamma",
+    "implementor": "wenshuo-dev",
+    "branch": "dev/wenshuo-dev",
+    "commit": "a370024c998d"
+  },
+  {
+    "task": "digest-widget",
+    "implementor": "zane-dev",
+    "branch": "dev/zane-dev",
+    "commit": "843d76a44652"
+  },
+  {
+    "task": "parser-service",
+    "implementor": "omar-dev",
+    "branch": "dev/omar-dev",
+    "commit": "ba1d1af3f4ee"
+  },
+  {
+    "task": "queue-watch",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "43b298b99321"
+  },
+  {
+    "task": "cleaner-editor",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "67f567dd5467"
+  },
+  {
+    "task": "scrub-stack-core",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "f03cc5e0183e"
+  },
+  {
+    "task": "workflow-monitor-omega",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "98234c3911cf"
+  },
+  {
+    "task": "snapshot-sync",
+    "implementor": "lueyang-dev",
+    "branch": "dev/lueyang-dev",
+    "commit": "5d41162a2417"
+  },
+  {
+    "task": "coupon-pipeline-pro",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "89ff8c966bf4"
+  },
+  {
+    "task": "pixel-sorter-gamma",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "0319615ae3eb"
+  },
+  {
+    "task": "ranking-worker",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "1079e811b62d"
+  },
+  {
+    "task": "calendar-daemon",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "81e6ba13483d"
+  },
+  {
+    "task": "route-node-lite",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "57c5b65d5c25"
+  },
+  {
+    "task": "bridge-service",
+    "implementor": "junxian_dev",
+    "branch": "dev/junxian_dev",
+    "commit": "db8cea451d9e"
+  },
+  {
+    "task": "catalog-dashboard",
+    "implementor": "tao_dev",
+    "branch": "dev/tao_dev",
+    "commit": "30b687355e55"
+  },
+  {
+    "task": "calendar-stack-beta",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "b402753425c6"
+  },
+  {
+    "task": "cache-viewer",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "3e02558e467f"
+  },
+  {
+    "task": "form-service-omega",
+    "implementor": "omar-dev",
+    "branch": "dev/omar-dev",
+    "commit": "b4a7db227ca8"
+  },
+  {
+    "task": "session-matrix",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "d6123e7eb45d"
+  },
+  {
+    "task": "report-queue",
+    "implementor": "vera-dev",
+    "branch": "dev/vera-dev",
+    "commit": "327b8483753b"
+  },
+  {
+    "task": "ranking-renderer-lite",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "abf2fbed57a8"
+  },
+  {
+    "task": "ranking-stack",
+    "implementor": "bora-dev",
+    "branch": "dev/bora-dev",
+    "commit": "d37c47deffa1"
+  },
+  {
+    "task": "scrub-client-edge",
+    "implementor": "yara-dev",
+    "branch": "dev/yara-dev",
+    "commit": "1b0e24acc0e8"
+  },
+  {
+    "task": "audit-node",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "c8f14c156c46"
+  },
+  {
+    "task": "renderer-stack",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "32afa3ee3960"
+  },
+  {
+    "task": "scrub-rocket",
+    "implementor": "ruige",
+    "branch": "dev/ruige",
+    "commit": "f58a82b70607"
+  },
+  {
+    "task": "portal-vault",
+    "implementor": "omar-dev",
+    "branch": "dev/omar-dev",
+    "commit": "6c550a559738"
+  },
+  {
+    "task": "helper-printer-beta",
+    "implementor": "mira-dev",
+    "branch": "dev/mira-dev",
+    "commit": "554a844ec465"
+  },
+  {
+    "task": "renderer-manager",
+    "implementor": "xena-dev",
+    "branch": "dev/xena-dev",
+    "commit": "43cd7cf4ba95"
+  },
+  {
+    "task": "signal-viewer-463",
+    "implementor": "omar-dev",
+    "branch": "dev/omar-dev",
+    "commit": "50a3b5baa6c7"
+  },
+  {
+    "task": "scrub-kit-gamma",
+    "implementor": "qi-dev",
+    "branch": "dev/qi-dev",
+    "commit": "7c842f62df9a"
+  },
+  {
+    "task": "queue-printer-pro",
+    "implementor": "dora-dev",
+    "branch": "dev/dora-dev",
+    "commit": "e3e31756a70e"
+  },
+  {
+    "task": "profile-hub",
+    "implementor": "hugo-dev",
+    "branch": "dev/hugo-dev",
+    "commit": "2454034bb0db"
+  },
+  {
+    "task": "catalog-lab-delta",
+    "implementor": "zhaochen",
+    "branch": "dev/zhaochen",
+    "commit": "2aadd13881a5"
+  },
+  {
+    "task": "form-lint",
+    "implementor": "cai-dev",
+    "branch": "dev/cai-dev",
+    "commit": "ac01089e8224"
+  },
+  {
+    "task": "search-table-lite",
+    "implementor": "ravi-dev",
+    "branch": "dev/ravi-dev",
+    "commit": "262701128c16"
+  },
+  {
+    "task": "badge-toolkit-470",
+    "implementor": "jl_dev",
+    "branch": "dev/jl_dev",
+    "commit": "040eb6049859"
+  },
+  {
+    "task": "workflow-stream-alpha",
+    "implementor": "lin-dev",
+    "branch": "dev/lin-dev",
+    "commit": "febf2cebc10d"
+  },
+  {
+    "task": "scanner-harness",
+    "implementor": "faye-dev",
+    "branch": "dev/faye-dev",
+    "commit": "ba802dd0eb20"
+  },
+  {
+    "task": "survey-service-473",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "3b42b964e414"
+  },
+  {
+    "task": "badge-editor-474",
+    "implementor": "tess-dev",
+    "branch": "dev/tess-dev",
+    "commit": "78cb2bfef155"
+  },
+  {
+    "task": "ledger-node-alpha",
+    "implementor": "xiaochen_dev",
+    "branch": "dev/xiaochen_dev",
+    "commit": "750f01e6dae5"
+  },
+  {
+    "task": "beacon-viewer-core",
+    "implementor": "gus-dev",
+    "branch": "dev/gus-dev",
+    "commit": "8c4c83959e27"
+  },
+  {
+    "task": "pixel-stack-omega",
+    "implementor": "yuxuan-dev",
+    "branch": "dev/yuxuan-dev",
+    "commit": "0398c6388d1f"
+  },
+  {
+    "task": "sync-lint",
+    "implementor": "gyy",
+    "branch": "dev/gyy",
+    "commit": "5423c308569d"
+  },
+  {
+    "task": "sync-portal",
+    "implementor": "lv",
+    "branch": "dev/lv",
+    "commit": "42f8d1410d75"
+  }
+]

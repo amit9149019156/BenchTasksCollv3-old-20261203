@@ -1,0 +1,4322 @@
+[
+  {
+    "name": "backup-matrix-delta",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "95.76",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "pixel-stack-edge",
+    "implementor": "zoe-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "93.72",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "backup-lab-edge",
+    "implementor": "lin-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "95.86",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "session-station-lite",
+    "implementor": "pia-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "92.16",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-stream",
+    "implementor": "zane-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "97.69",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-viewer-gamma",
+    "implementor": "gyy",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "97.91",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "sync-console-core",
+    "implementor": "hugo-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "86.27",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-station-beta",
+    "implementor": "faye-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "94.64",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "signal-monitor",
+    "implementor": "xiaochen_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "86.13",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-toolkit",
+    "implementor": "bora-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "88.71",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-harness",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "88.61",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-harness-alpha",
+    "implementor": "gyy",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "93.04",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-stream",
+    "implementor": "faye-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "94.72",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-dashboard",
+    "implementor": "vera-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "92.97",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "gateway-adapter-lite",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "88.57",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cleaner-console",
+    "implementor": "eli-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "99.06",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-console",
+    "implementor": "sol-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "89.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-engine-beta",
+    "implementor": "lueyang-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "99.44",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-editor",
+    "implementor": "sol-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "93.33",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "editor-manager",
+    "implementor": "yuzhen-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "99.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "filter-engine-lite",
+    "implementor": "wade-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "87.30",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-node",
+    "implementor": "zoe-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "86.13",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "bridge-kit-core",
+    "implementor": "xena-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "90.44",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-service-edge",
+    "implementor": "omar-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "99.08",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "tracker-lab",
+    "implementor": "sana-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "90.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cleaner-harness",
+    "implementor": "haoze",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "91.58",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-service-lite",
+    "implementor": "lin-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "93.90",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "survey-indexer",
+    "implementor": "lin-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "85.69",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "asset-vault-edge",
+    "implementor": "ravi-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "94.09",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-hub",
+    "implementor": "jl_dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "96.37",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-scanner-core",
+    "implementor": "zane-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "98.10",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "portal-watch-gamma",
+    "implementor": "sol-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "94.83",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-vault-core",
+    "implementor": "haoze",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "98.51",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-sync-gamma",
+    "implementor": "bora-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "86.48",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "invoice-watch-beta",
+    "implementor": "mira-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "88.93",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-node-edge",
+    "implementor": "hugo-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "89.06",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "watcher-dashboard-edge",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "93.32",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "booking-bot-gamma",
+    "implementor": "bora-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "94.62",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-vault-gamma",
+    "implementor": "tess-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "95.25",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-widget-plus",
+    "implementor": "vera-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "93.89",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "calendar-sorter-omega",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "98.34",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-station",
+    "implementor": "jl_dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "97.26",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-renderer-delta",
+    "implementor": "lv",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "94.59",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-indexer",
+    "implementor": "eli-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "87.23",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "catalog-panel-alpha",
+    "implementor": "junteng_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "89.95",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "coupon-monitor",
+    "implementor": "haoze",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "86.12",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "signal-matrix-plus",
+    "implementor": "mira-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "86.48",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "signal-panel",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "90.34",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "metric-adapter",
+    "implementor": "xiaochen_dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "85.22",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cleaner-gallery-beta",
+    "implementor": "xena-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "86.60",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-toolkit",
+    "implementor": "faye-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "89.55",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "helper-gallery",
+    "implementor": "omar-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "91.94",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "beacon-kit",
+    "implementor": "haoze",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "92.03",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-rocket",
+    "implementor": "lin-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "98.74",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-lab",
+    "implementor": "lin-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "91.89",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "gateway-scanner-alpha",
+    "implementor": "mira-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "90.29",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "metric-daemon-beta",
+    "implementor": "ines-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "93.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-bundle",
+    "implementor": "umar-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "88.12",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-validator",
+    "implementor": "ines-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "85.22",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-gallery",
+    "implementor": "yara-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "93.26",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-validator",
+    "implementor": "pia-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "83.60",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-catalog",
+    "implementor": "lin-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "84.33",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-renderer",
+    "implementor": "ines-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "83.90",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-viewer",
+    "implementor": "zane-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "83.99",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-daemon",
+    "implementor": "jl_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "84.29",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "watcher-pipeline",
+    "implementor": "wenshuo-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "84.33",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-editor",
+    "implementor": "yuxuan-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "84.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-table-delta",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "83.59",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-worker",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "83.82",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "backup-dashboard",
+    "implementor": "jl_dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "84.77",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "workflow-table-core",
+    "implementor": "wenshuo-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "83.47",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-sorter-pro",
+    "implementor": "zane-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "84.53",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "invoice-sorter",
+    "implementor": "jl_dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "84.09",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-hub",
+    "implementor": "ravi-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "83.28",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "survey-service",
+    "implementor": "mira-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "84.84",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-matrix-lite",
+    "implementor": "xiaochen_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "84.39",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-kit-gamma",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "84.38",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "asset-lab",
+    "implementor": "zhaochen",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "84.72",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-pipeline-core",
+    "implementor": "pia-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "84.62",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "profile-gallery",
+    "implementor": "gyy",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "84.71",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-stream",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "94.81",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-manager",
+    "implementor": "vera-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "95.45",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-writer",
+    "implementor": "pia-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "87.70",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-panel",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "85.38",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "profile-adapter-plus",
+    "implementor": "sana-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "88.71",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "renderer-bundle",
+    "implementor": "pia-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "88.94",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-engine",
+    "implementor": "qi-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "88.29",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-console-beta",
+    "implementor": "fan-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "94.71",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-manager-alpha",
+    "implementor": "wenshuo-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "93.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "backup-node",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "95.35",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "portal-node-alpha",
+    "implementor": "tess-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "88.37",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-widget",
+    "implementor": "yuxuan-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "93.71",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-sync-core",
+    "implementor": "yuzhen-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "94.25",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-worker",
+    "implementor": "omar-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "96.95",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-dashboard-094",
+    "implementor": "zoe-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "92.33",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "profile-queue",
+    "implementor": "lueyang-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "91.55",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "invoice-node-omega",
+    "implementor": "wade-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "95.99",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-printer-delta",
+    "implementor": "ravi-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "94.51",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "export-suite",
+    "implementor": "hugo-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "96.73",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-worker-pro",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "96.59",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "survey-toolkit",
+    "implementor": "sana-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "93.02",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "gateway-hub-lite",
+    "implementor": "yuzhen-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "96.01",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "booking-monitor-omega",
+    "implementor": "zoe-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "68.36",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "backup-writer",
+    "implementor": "tess-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "63.04",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "billing-writer-delta",
+    "implementor": "gyy",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "62.08",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "parser-suite-beta",
+    "implementor": "qi-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "55.81",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "token-queue",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "73.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-monitor",
+    "implementor": "gus-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "39.87",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "renderer-adapter",
+    "implementor": "yuzhen-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "69.64",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "cache-router",
+    "implementor": "junxian_dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "80.23",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "catalog-lab",
+    "implementor": "ravi-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "58.03",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "renderer-table-edge",
+    "implementor": "qi-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "45.84",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "loader-router-edge",
+    "implementor": "ravi-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "67.62",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "ranking-agent-plus",
+    "implementor": "mira-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "35.15",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "mapper-client",
+    "implementor": "omar-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "67.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "backup-stream-edge",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "47.57",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "schema-pipeline-plus",
+    "implementor": "hugo-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "79.58",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "asset-manager-delta",
+    "implementor": "zane-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "70.06",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "bridge-worker",
+    "implementor": "lueyang-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "68.92",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "watcher-suite",
+    "implementor": "jl_dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "65.52",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-studio",
+    "implementor": "vera-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "32.17",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "editor-adapter",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "51.63",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "export-scanner",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "38.13",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "route-queue",
+    "implementor": "ines-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "72.50",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "billing-validator",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "61.13",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "loader-validator",
+    "implementor": "eli-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "80.62",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "ledger-printer",
+    "implementor": "fan-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "44.15",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "badge-harness",
+    "implementor": "zane-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "43.33",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "mapper-stack-beta",
+    "implementor": "tess-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "38.88",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "metric-lint-pro",
+    "implementor": "omar-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "38.30",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "profile-stack",
+    "implementor": "vera-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "30.09",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "pixel-router-plus",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "68.15",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "cleaner-lab-omega",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "77.43",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "export-renderer",
+    "implementor": "ines-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "84.75",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "filter-rocket",
+    "implementor": "pia-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "55.43",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "backup-adapter-edge",
+    "implementor": "mira-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "62.35",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "badge-viewer-gamma",
+    "implementor": "ruige",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "48.22",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "tracker-hub-edge",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "67.26",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "sync-stream-plus",
+    "implementor": "fan-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "49.83",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "sync-sorter",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "32.85",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "scrub-writer-gamma",
+    "implementor": "junxian_dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "46.89",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "calendar-worker",
+    "implementor": "lv",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "45.32",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-manager",
+    "implementor": "sol-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "44.95",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "roster-bridge",
+    "implementor": "zhaochen",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "77.25",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "search-validator",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "44.28",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "ledger-rocket",
+    "implementor": "pia-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "47.63",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "renderer-bundle-146",
+    "implementor": "fan-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "67.23",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "pixel-renderer-core",
+    "implementor": "junteng_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "37.06",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "notify-engine",
+    "implementor": "xena-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "76.26",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-lint",
+    "implementor": "zhaochen",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "41.04",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "parser-printer-beta",
+    "implementor": "xena-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "54.61",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "scrub-bridge",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "28.30",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "bridge-service-delta",
+    "implementor": "ines-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "39.17",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-stream-edge",
+    "implementor": "yuzhen-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "53.74",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "notify-studio",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "70.28",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "watcher-client-lite",
+    "implementor": "tess-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "41.93",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "asset-suite-lite",
+    "implementor": "gus-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "55.87",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "profile-vault-core",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "75.81",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "queue-client",
+    "implementor": "ravi-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "73.51",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "search-catalog-core",
+    "implementor": "qi-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "64.71",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "loader-scanner",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "34.66",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "route-vault-edge",
+    "implementor": "qi-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "49.88",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "backup-printer",
+    "implementor": "junxian_dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "65.31",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-monitor",
+    "implementor": "wade-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "50.47",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "route-writer",
+    "implementor": "ruige",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "58.26",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-printer-alpha",
+    "implementor": "tess-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "77.88",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "pixel-rocket",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "53.34",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "metric-sorter",
+    "implementor": "xiaochen_dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "74.97",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "export-queue",
+    "implementor": "lueyang-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "52.89",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-gallery",
+    "implementor": "wenshuo-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "83.45",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "badge-vault",
+    "implementor": "ravi-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "38.27",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "cache-dashboard-omega",
+    "implementor": "wenshuo-dev",
+    "origin": "baseline",
+    "subtype": "import",
+    "completion_rate": "63.09",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "helper-watch-edge",
+    "implementor": "umar-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "61.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-stream",
+    "implementor": "junteng_dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "46.88",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "queue-stream-lite",
+    "implementor": "zhaochen",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "57.91",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "pixel-dashboard-delta",
+    "implementor": "sana-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "40.13",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "editor-hub",
+    "implementor": "mira-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "76.41",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "portal-station",
+    "implementor": "cai-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "68.87",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "workflow-scanner",
+    "implementor": "umar-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "56.66",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-toolkit-edge",
+    "implementor": "junxian_dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "36.52",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "upload-harness",
+    "implementor": "zane-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "42.36",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "signal-viewer",
+    "implementor": "lin-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "83.72",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "filter-viewer",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "70.94",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "queue-dashboard",
+    "implementor": "dora-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "71.49",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-stack",
+    "implementor": "omar-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "42.80",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-catalog-plus",
+    "implementor": "omar-dev",
+    "origin": "baseline",
+    "subtype": "bugfix",
+    "completion_rate": "62.30",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "audit-toolkit-186",
+    "implementor": "bora-dev",
+    "origin": "baseline",
+    "subtype": "refactor",
+    "completion_rate": "33.96",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "scanner-validator-beta",
+    "implementor": "faye-dev",
+    "origin": "baseline",
+    "subtype": "feature",
+    "completion_rate": "52.37",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "helper-portal-pro",
+    "implementor": "abel-dev",
+    "origin": "baseline",
+    "subtype": "spike",
+    "completion_rate": "71.24",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "badge-printer-lite",
+    "implementor": "lueyang-dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "65.85",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "roster-engine",
+    "implementor": "tao_dev",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "50.03",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "profile-indexer",
+    "implementor": "lv",
+    "origin": "baseline",
+    "subtype": "integration",
+    "completion_rate": "31.86",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "survey-lint",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-console",
+    "implementor": "vera-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-engine-beta",
+    "implementor": "sana-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "beacon-client-delta",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-daemon",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-panel",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-validator-pro",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "signal-portal",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "mapper-client-200",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "upload-stack",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "backup-dashboard-202",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "workflow-stream",
+    "implementor": "sol-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-manager-plus",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-agent-edge",
+    "implementor": "xena-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "session-panel",
+    "implementor": "zhaochen",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "gateway-station-pro",
+    "implementor": "tess-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "report-hub",
+    "implementor": "wade-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "helper-lint-core",
+    "implementor": "zane-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-hub",
+    "implementor": "dora-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "mapper-gallery-alpha",
+    "implementor": "haoze",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.50",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-client",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "90.63",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-sorter-delta",
+    "implementor": "ines-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "90.17",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-station-214",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "90.64",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "bridge-stream-pro",
+    "implementor": "xena-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "89.81",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-queue",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "87.63",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "signal-worker",
+    "implementor": "wenshuo-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "91.00",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-printer",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "88.15",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "catalog-suite",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "83.26",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-printer-pro",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "89.40",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "signal-studio",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "87.90",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "asset-monitor-beta",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "83.27",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-pipeline-omega",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "92.03",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-agent",
+    "implementor": "bora-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "92.69",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-dashboard-delta",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "93.98",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-manager-beta",
+    "implementor": "wade-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "87.01",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "report-widget",
+    "implementor": "umar-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "86.81",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-catalog",
+    "implementor": "tess-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "93.75",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-bundle-gamma",
+    "implementor": "abel-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "83.29",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "gateway-hub",
+    "implementor": "umar-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "99.64",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-stream",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "89.18",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "backup-bridge-beta",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "84.74",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-harness",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "95.14",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-vault-alpha",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "90.40",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "catalog-lab-pro",
+    "implementor": "bora-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "96.22",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "gateway-console",
+    "implementor": "vera-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "86.27",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "session-studio-plus",
+    "implementor": "haoze",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "98.68",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-bundle-gamma",
+    "implementor": "abel-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "93.46",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "export-editor",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "86.12",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-worker-plus",
+    "implementor": "fan-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.91",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-writer",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "87.95",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-bundle",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "97.12",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "filter-portal",
+    "implementor": "zane-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "97.91",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "workflow-watch-core",
+    "implementor": "wenshuo-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "98.55",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-indexer-omega",
+    "implementor": "xena-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "84.58",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "watcher-monitor-delta",
+    "implementor": "omar-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "92.44",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-console-core",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "88.32",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "form-renderer",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "93.02",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "pixel-matrix-lite",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "92.61",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-toolkit",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "87.67",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "bridge-harness",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "96.17",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "profile-pipeline-omega",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "90.09",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-portal",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "99.04",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "form-agent",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "93.69",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-sorter",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "89.23",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-hub",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "92.55",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "signal-portal-gamma",
+    "implementor": "lin-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "90.78",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "watcher-agent",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "84.54",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cleaner-indexer",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "88.54",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "export-harness-plus",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "85.72",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "renderer-renderer",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "96.85",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-engine-lite",
+    "implementor": "pia-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "98.00",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "helper-sync",
+    "implementor": "abel-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "91.94",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-stream-264",
+    "implementor": "dora-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "89.81",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cleaner-table",
+    "implementor": "zane-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "98.25",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-portal-beta",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "85.02",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "booking-gallery",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "91.65",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "schema-stack",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "86.60",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "schema-manager-gamma",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "83.91",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "upload-service",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "84.65",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "renderer-validator",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "89.03",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "renderer-harness",
+    "implementor": "lin-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "83.10",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-gallery",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "83.05",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-vault-alpha",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "99.59",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "asset-sorter",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "87.29",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "form-widget-alpha",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.54",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-hub-alpha",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "95.28",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-dashboard-plus",
+    "implementor": "bora-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "96.25",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "bridge-pipeline-delta",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "90.44",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-table",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "85.55",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "backup-editor",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "84.39",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-lab-pro",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "85.92",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "invoice-engine",
+    "implementor": "gus-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "97.65",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "metric-watch-core",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "90.94",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "schema-panel-pro",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "96.78",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "report-viewer-delta",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "99.22",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-writer",
+    "implementor": "pia-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "83.96",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "renderer-service-plus",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "92.39",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-catalog",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "85.45",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "roster-console",
+    "implementor": "lin-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "89.80",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "coupon-toolkit-lite",
+    "implementor": "gus-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "85.69",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "schema-lint",
+    "implementor": "zhaochen",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "95.94",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "editor-queue-gamma",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "94.91",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-service",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "89.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-table",
+    "implementor": "wade-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "93.84",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "audit-writer",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "91.88",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-node-core",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "88.18",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "renderer-renderer-298",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "95.97",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "pixel-widget",
+    "implementor": "sol-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "99.43",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "coupon-catalog-alpha",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "99.10",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-catalog",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "94.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-harness-302",
+    "implementor": "haoze",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "98.75",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-dashboard-beta",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "85.07",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "upload-dashboard",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "84.68",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "report-toolkit",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "96.90",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-lint-alpha",
+    "implementor": "fan-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "95.88",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "helper-agent",
+    "implementor": "yuzhen-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.89",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ranking-validator-plus",
+    "implementor": "zhaochen",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "91.44",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "booking-suite-edge",
+    "implementor": "fan-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "90.86",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "calendar-table-lite",
+    "implementor": "zhaochen",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "98.18",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "parser-portal",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "87.89",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-queue-beta",
+    "implementor": "gus-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "98.04",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "beacon-scanner",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "97.71",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "catalog-node-lite",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "86.94",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "profile-rocket",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "92.39",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-sorter",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.97",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "survey-hub",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "92.93",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "report-lint-core",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "88.10",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-printer",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "91.51",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-studio-plus",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "94.06",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "booking-kit-plus",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "88.78",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "pixel-dashboard-alpha",
+    "implementor": "vera-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "93.98",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "coupon-router",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "93.14",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-matrix-delta",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "96.00",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "export-stack-core",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "99.22",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "export-dashboard-beta",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "88.68",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "editor-adapter-327",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "99.46",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-monitor",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "95.75",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "mapper-portal",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "93.08",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-suite-alpha",
+    "implementor": "umar-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "83.97",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-worker-omega",
+    "implementor": "abel-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "96.23",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-bridge",
+    "implementor": "zhaochen",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "94.02",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "coupon-bundle-plus",
+    "implementor": "omar-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "97.99",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "metric-widget",
+    "implementor": "abel-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "95.44",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-queue-core",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "83.24",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-console-omega",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "invoice-rocket",
+    "implementor": "zoe-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-writer",
+    "implementor": "tess-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-sorter",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-studio-edge",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "billing-queue",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "filter-pipeline",
+    "implementor": "dora-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "sync-node",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "editor-sync",
+    "implementor": "fan-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "queue-widget",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-router-alpha",
+    "implementor": "bora-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-indexer",
+    "implementor": "dora-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "calendar-dashboard-gamma",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "notify-lab-edge",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "helper-table-alpha",
+    "implementor": "abel-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "token-bridge-beta",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "mapper-gallery-gamma",
+    "implementor": "ines-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-bot-beta",
+    "implementor": "ines-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "badge-lint-alpha",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "cache-catalog-lite",
+    "implementor": "lin-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "82.49",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "survey-studio",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "90.27",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "badge-matrix",
+    "implementor": "sana-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "92.02",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "beacon-indexer-core",
+    "implementor": "zane-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "87.72",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "token-pipeline",
+    "implementor": "zane-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "94.51",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "session-engine",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "91.70",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "sync-router-pro",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "87.85",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "notify-sync-plus",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "86.61",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "digest-router",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "93.22",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "ranking-vault",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "90.18",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "bridge-manager-beta",
+    "implementor": "haoze",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "86.39",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "parser-stack-delta",
+    "implementor": "sana-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "86.71",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "digest-stack",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "89.66",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "backup-panel",
+    "implementor": "omar-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "84.19",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "editor-scanner",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "93.62",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "form-table-pro",
+    "implementor": "haoze",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "88.48",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "badge-indexer",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "93.72",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "queue-studio",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "97.64",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "booking-pipeline",
+    "implementor": "bora-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "84.50",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "survey-monitor",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "85.76",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "queue-vault-gamma",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "95.29",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "backup-toolkit-core",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "87.44",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "signal-queue",
+    "implementor": "yuzhen-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "95.87",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "tracker-panel-alpha",
+    "implementor": "wenshuo-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "93.56",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "audit-bot",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "89.26",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "tracker-bot-core",
+    "implementor": "xena-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "91.40",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "portal-stack",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "94.80",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "filter-scanner",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "88.38",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "loader-table",
+    "implementor": "fan-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "89.14",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "mapper-adapter",
+    "implementor": "ines-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "92.58",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "gateway-widget",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "89.28",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-panel",
+    "implementor": "zane-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "97.52",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scanner-toolkit-delta",
+    "implementor": "wade-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "95.26",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-panel-pro",
+    "implementor": "zhaochen",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "90.61",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "invoice-panel-edge",
+    "implementor": "tess-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "89.91",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-sync",
+    "implementor": "wade-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "93.69",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "booking-validator",
+    "implementor": "wade-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "93.43",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "watcher-viewer-core",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "91.59",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "snapshot-hub-alpha",
+    "implementor": "tess-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "91.28",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "ledger-stream",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "89.10",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "helper-worker-core",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "94.27",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "coupon-service-gamma",
+    "implementor": "ines-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "94.89",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "form-matrix",
+    "implementor": "sana-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "87.85",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-pipeline",
+    "implementor": "umar-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "95.87",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "digest-sync",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "88.19",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "portal-manager",
+    "implementor": "vera-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "94.84",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "watcher-studio-lite",
+    "implementor": "pia-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "94.41",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-queue-402",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "90.33",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "report-bot",
+    "implementor": "ines-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "96.92",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "export-viewer",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "39.00",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "editor-matrix",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "76.57",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "calendar-scanner",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "73.76",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-gallery",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "56.29",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "invoice-lab",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "62.56",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "parser-harness-lite",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "78.14",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "watcher-hub",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "60.35",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "pixel-writer-alpha",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "53.50",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "scrub-kit-core",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "59.37",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "parser-scanner-core",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "70.24",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "cache-panel",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "75.11",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "search-sync-alpha",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "49.52",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "booking-bridge",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "55.00",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "mapper-client-417",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "43.18",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "invoice-adapter",
+    "implementor": "lin-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "68.01",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "renderer-lab",
+    "implementor": "junteng_dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "74.58",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "catalog-kit",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "69.27",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "export-writer",
+    "implementor": "eli-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "37.16",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "audit-indexer",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "68.06",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "catalog-router",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "42.09",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "scrub-node",
+    "implementor": "gus-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "75.82",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "scrub-matrix",
+    "implementor": "wade-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "64.69",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "scrub-suite-core",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "38.42",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "cache-gallery",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "35.39",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "bridge-client-alpha",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "46.36",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "audit-bot-429",
+    "implementor": "bora-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "69.35",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "route-viewer",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "44.10",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "workflow-stream-431",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "54.40",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "workflow-editor",
+    "implementor": "umar-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "37.00",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "filter-sorter-plus",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "69.36",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "route-console-gamma",
+    "implementor": "wenshuo-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "45.77",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "digest-widget",
+    "implementor": "zane-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "44.89",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "parser-service",
+    "implementor": "omar-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "46.73",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "queue-watch",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "47.68",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "cleaner-editor",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "42.61",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-stack-core",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "72.70",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "workflow-monitor-omega",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "36.13",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "snapshot-sync",
+    "implementor": "lueyang-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "41.19",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "coupon-pipeline-pro",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "63.80",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "pixel-sorter-gamma",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "72.69",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "ranking-worker",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "53.02",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "calendar-daemon",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "51.75",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "route-node-lite",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "42.76",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "bridge-service",
+    "implementor": "junxian_dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "59.94",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "catalog-dashboard",
+    "implementor": "tao_dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "58.48",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "calendar-stack-beta",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "81.39",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "cache-viewer",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "43.70",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "form-service-omega",
+    "implementor": "omar-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "47.36",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "session-matrix",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "43.47",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "report-queue",
+    "implementor": "vera-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "72.63",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "ranking-renderer-lite",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "73.21",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "ranking-stack",
+    "implementor": "bora-dev",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "72.51",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-client-edge",
+    "implementor": "yara-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "37.87",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "audit-node",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "58.86",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "renderer-stack",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "74.11",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "scrub-rocket",
+    "implementor": "ruige",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "63.94",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "portal-vault",
+    "implementor": "omar-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "42.97",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "helper-printer-beta",
+    "implementor": "mira-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "43.70",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "renderer-manager",
+    "implementor": "xena-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "43.89",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "signal-viewer-463",
+    "implementor": "omar-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "65.58",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "scrub-kit-gamma",
+    "implementor": "qi-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "76.23",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "queue-printer-pro",
+    "implementor": "dora-dev",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "82.34",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "profile-hub",
+    "implementor": "hugo-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "74.52",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "catalog-lab-delta",
+    "implementor": "zhaochen",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "68.78",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "form-lint",
+    "implementor": "cai-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "68.84",
+    "docs_task": true,
+    "eval_main": true
+  },
+  {
+    "name": "search-table-lite",
+    "implementor": "ravi-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "48.15",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "badge-toolkit-470",
+    "implementor": "jl_dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "67.57",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "workflow-stream-alpha",
+    "implementor": "lin-dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "49.58",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "scanner-harness",
+    "implementor": "faye-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "66.86",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "survey-service-473",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "bugfix",
+    "completion_rate": "65.96",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "badge-editor-474",
+    "implementor": "tess-dev",
+    "origin": "incoming",
+    "subtype": "import",
+    "completion_rate": "52.70",
+    "docs_task": true,
+    "eval_main": false
+  },
+  {
+    "name": "ledger-node-alpha",
+    "implementor": "xiaochen_dev",
+    "origin": "incoming",
+    "subtype": "spike",
+    "completion_rate": "81.91",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "beacon-viewer-core",
+    "implementor": "gus-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "73.78",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "pixel-stack-omega",
+    "implementor": "yuxuan-dev",
+    "origin": "incoming",
+    "subtype": "refactor",
+    "completion_rate": "37.72",
+    "docs_task": false,
+    "eval_main": false
+  },
+  {
+    "name": "sync-lint",
+    "implementor": "gyy",
+    "origin": "incoming",
+    "subtype": "feature",
+    "completion_rate": "57.72",
+    "docs_task": false,
+    "eval_main": true
+  },
+  {
+    "name": "sync-portal",
+    "implementor": "lv",
+    "origin": "incoming",
+    "subtype": "integration",
+    "completion_rate": "79.39",
+    "docs_task": false,
+    "eval_main": false
+  }
+]
