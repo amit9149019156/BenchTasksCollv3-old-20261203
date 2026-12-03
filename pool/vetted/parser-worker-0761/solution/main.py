@@ -1,0 +1,14 @@
+import argparse
+import asyncio
+
+
+#parser-worker-0761 reference implementation
+async def main(args):
+    return 'implemented parser-worker-0761'
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--agent_workspace', required=False)
+    args = parser.parse_args()
+    print(asyncio.run(main(args)))
