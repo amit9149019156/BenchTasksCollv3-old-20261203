@@ -1,0 +1,5100 @@
+{
+  "audit_run": "2026-Q4",
+  "cutoff_days": 28,
+  "min_pass_rate": 0.9,
+  "total": 960,
+  "approved_count": 219,
+  "discrepancy_count": 741,
+  "reason_counts": {
+    "missing_docs": 15,
+    "missing_eval": 42,
+    "stale_commit": 348,
+    "low_test_pass": 373,
+    "status_not_implemented": 300,
+    "owner_mismatch": 78
+  },
+  "approved": [
+    "adaptive-analyzer",
+    "adaptive-converter",
+    "adaptive-monitor",
+    "async-adapter",
+    "async-analyzer",
+    "async-client",
+    "async-compiler",
+    "async-dashboard",
+    "async-parser",
+    "atomic-bridge",
+    "atomic-checker",
+    "atomic-connector",
+    "atomic-dispatcher",
+    "batch-archiver",
+    "batch-builder",
+    "batch-compiler",
+    "batch-converter",
+    "binary-connector",
+    "binary-parser",
+    "binary-scheduler",
+    "cached-cache",
+    "cached-dashboard",
+    "cached-exporter",
+    "central-agent",
+    "central-builder",
+    "central-checker",
+    "central-collector",
+    "central-dispatcher",
+    "central-indexer",
+    "cloud-adapter",
+    "cloud-bridge",
+    "cloud-compiler",
+    "cloud-formatter",
+    "cloud-parser",
+    "cloud-resolver",
+    "compact-agent",
+    "compact-analyzer",
+    "compact-checker",
+    "compact-client",
+    "compact-connector",
+    "compact-parser",
+    "compact-resolver",
+    "concurrent-agent",
+    "concurrent-analyzer",
+    "concurrent-compiler",
+    "concurrent-formatter",
+    "config-collector",
+    "config-converter",
+    "config-indexer",
+    "config-loader",
+    "crypto-adapter",
+    "crypto-agent",
+    "crypto-analyzer",
+    "crypto-scheduler",
+    "custom-builder",
+    "custom-collector",
+    "custom-connector",
+    "custom-converter",
+    "custom-dispatcher",
+    "custom-gateway",
+    "custom-resolver",
+    "custom-scheduler",
+    "dedicated-compiler",
+    "dedicated-scheduler",
+    "delta-client",
+    "delta-collector",
+    "delta-exporter",
+    "delta-indexer",
+    "delta-loader",
+    "delta-parser",
+    "distributed-adapter",
+    "distributed-archiver",
+    "distributed-bridge",
+    "distributed-builder",
+    "distributed-exporter",
+    "distributed-resolver",
+    "dynamic-builder",
+    "dynamic-compiler",
+    "dynamic-dispatcher",
+    "dynamic-exporter",
+    "dynamic-formatter",
+    "dynamic-gateway",
+    "edge-analyzer",
+    "edge-archiver",
+    "edge-client",
+    "edge-exporter",
+    "elastic-agent",
+    "elastic-archiver",
+    "elastic-compiler",
+    "elastic-connector",
+    "embedded-client",
+    "embedded-compiler",
+    "embedded-exporter",
+    "event-builder",
+    "event-client",
+    "event-compiler",
+    "event-dispatcher",
+    "event-loader",
+    "event-resolver",
+    "fast-agent",
+    "fast-analyzer",
+    "fast-checker",
+    "fast-dispatcher",
+    "fast-gateway",
+    "fast-monitor",
+    "fast-resolver",
+    "federated-bridge",
+    "federated-collector",
+    "federated-dispatcher",
+    "federated-indexer",
+    "federated-loader",
+    "flexible-agent",
+    "flexible-bridge",
+    "flexible-checker",
+    "flexible-dashboard",
+    "flexible-dispatcher",
+    "flexible-loader",
+    "flexible-scheduler",
+    "graph-client",
+    "graph-connector",
+    "graph-gateway",
+    "graph-parser",
+    "graph-resolver",
+    "hybrid-bridge",
+    "hybrid-builder",
+    "hybrid-cache",
+    "hybrid-checker",
+    "hybrid-client",
+    "hybrid-connector",
+    "hybrid-dashboard",
+    "hybrid-formatter",
+    "hybrid-loader",
+    "hybrid-monitor",
+    "hybrid-parser",
+    "hybrid-resolver",
+    "incremental-builder",
+    "incremental-cache",
+    "incremental-compiler",
+    "incremental-connector",
+    "incremental-dispatcher",
+    "incremental-exporter",
+    "incremental-loader",
+    "interactive-adapter",
+    "interactive-archiver",
+    "interactive-client",
+    "interactive-collector",
+    "interactive-dispatcher",
+    "lightweight-analyzer",
+    "lightweight-archiver",
+    "lightweight-client",
+    "lightweight-compiler",
+    "lightweight-converter",
+    "lightweight-dispatcher",
+    "local-adapter",
+    "local-analyzer",
+    "local-collector",
+    "local-connector",
+    "local-dashboard",
+    "local-indexer",
+    "local-monitor",
+    "local-resolver",
+    "modular-cache",
+    "modular-compiler",
+    "modular-connector",
+    "modular-converter",
+    "modular-dispatcher",
+    "modular-formatter",
+    "modular-indexer",
+    "modular-loader",
+    "multi-connector",
+    "multi-gateway",
+    "multi-indexer",
+    "multi-scheduler",
+    "near-agent",
+    "near-analyzer",
+    "near-archiver",
+    "near-indexer",
+    "near-resolver",
+    "offline-client",
+    "offline-dispatcher",
+    "offline-resolver",
+    "parallel-archiver",
+    "parallel-checker",
+    "parallel-converter",
+    "parallel-gateway",
+    "parallel-loader",
+    "parallel-monitor",
+    "parallel-parser",
+    "persistent-adapter",
+    "persistent-archiver",
+    "persistent-bridge",
+    "persistent-builder",
+    "persistent-cache",
+    "persistent-client",
+    "persistent-connector",
+    "persistent-converter",
+    "persistent-indexer",
+    "persistent-resolver",
+    "portable-archiver",
+    "portable-bridge",
+    "portable-builder",
+    "portable-converter",
+    "portable-monitor",
+    "real-adapter",
+    "real-bridge",
+    "real-compiler",
+    "real-converter",
+    "real-parser",
+    "remote-agent",
+    "remote-bridge",
+    "remote-cache",
+    "remote-client",
+    "remote-collector",
+    "remote-compiler",
+    "remote-converter",
+    "remote-dispatcher",
+    "remote-exporter",
+    "secure-compiler",
+    "secure-dashboard"
+  ],
+  "discrepancies": [
+    {
+      "task": "adaptive-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-agent",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "adaptive-archiver",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-bridge",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-builder",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "adaptive-cache",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-checker",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "adaptive-client",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "adaptive-collector",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "adaptive-compiler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "adaptive-connector",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "adaptive-dashboard",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "adaptive-dispatcher",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "adaptive-formatter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-gateway",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-indexer",
+      "reasons": [
+        "missing_docs",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "adaptive-loader",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "adaptive-parser",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "adaptive-resolver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "adaptive-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "async-agent",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "async-archiver",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "async-bridge",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "async-builder",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "async-cache",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "async-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "async-collector",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "async-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "async-converter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "async-dispatcher",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "async-exporter",
+      "reasons": [
+        "missing_eval",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "async-formatter",
+      "reasons": [
+        "missing_eval",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "async-gateway",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "async-indexer",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "async-loader",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "async-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "async-resolver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "async-scheduler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "atomic-adapter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "atomic-agent",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "atomic-analyzer",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "atomic-archiver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "atomic-builder",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "atomic-cache",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "atomic-client",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "atomic-collector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "atomic-compiler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "atomic-converter",
+      "reasons": [
+        "missing_docs"
+      ]
+    },
+    {
+      "task": "atomic-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "atomic-exporter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "atomic-formatter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "atomic-gateway",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "atomic-indexer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "atomic-loader",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "atomic-monitor",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "atomic-parser",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "atomic-resolver",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "atomic-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-agent",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-analyzer",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "batch-bridge",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "batch-cache",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "batch-checker",
+      "reasons": [
+        "missing_eval",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "batch-client",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-collector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "batch-connector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "batch-dashboard",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "batch-dispatcher",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-exporter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "batch-formatter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-gateway",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-indexer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "batch-loader",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "batch-monitor",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "batch-parser",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "batch-resolver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "batch-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "binary-adapter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "binary-agent",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "binary-analyzer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-archiver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-builder",
+      "reasons": [
+        "missing_docs"
+      ]
+    },
+    {
+      "task": "binary-cache",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-checker",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "binary-client",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-collector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "binary-compiler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "binary-converter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "binary-dashboard",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "binary-dispatcher",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "binary-exporter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "binary-formatter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-gateway",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "binary-indexer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-loader",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "binary-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "binary-resolver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-adapter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-agent",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "cached-analyzer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-archiver",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "cached-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-builder",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-checker",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cached-client",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "cached-collector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-compiler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cached-connector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cached-converter",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "cached-dispatcher",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cached-formatter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "cached-gateway",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "cached-indexer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-loader",
+      "reasons": [
+        "missing_docs",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cached-parser",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "cached-resolver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cached-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "central-adapter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-archiver",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "central-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "central-cache",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "central-client",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-compiler",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "central-connector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-converter",
+      "reasons": [
+        "missing_eval",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-dashboard",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "central-exporter",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "central-formatter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-gateway",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-loader",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "central-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "central-parser",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "central-resolver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "central-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-agent",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "cloud-archiver",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "cloud-builder",
+      "reasons": [
+        "missing_eval",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cloud-cache",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cloud-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-client",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-collector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cloud-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-converter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cloud-dashboard",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-dispatcher",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "cloud-gateway",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-indexer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "cloud-loader",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cloud-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "cloud-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "compact-adapter",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "compact-archiver",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-bridge",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "compact-builder",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "compact-cache",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-collector",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "compact-compiler",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "compact-converter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-dashboard",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "compact-dispatcher",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-exporter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-formatter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-gateway",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-indexer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "compact-loader",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "compact-scheduler",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "concurrent-adapter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "concurrent-archiver",
+      "reasons": [
+        "missing_eval",
+        "low_test_pass",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "concurrent-bridge",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "concurrent-builder",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "concurrent-cache",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "concurrent-checker",
+      "reasons": [
+        "missing_docs",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "concurrent-client",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "concurrent-collector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "concurrent-connector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "concurrent-converter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "concurrent-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "concurrent-dispatcher",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "concurrent-exporter",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "concurrent-gateway",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "concurrent-indexer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "concurrent-loader",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "concurrent-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "concurrent-parser",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "concurrent-resolver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "concurrent-scheduler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-adapter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-agent",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "config-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "config-archiver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "config-bridge",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-builder",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "config-cache",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "config-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "config-client",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "config-compiler",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-connector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "config-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "config-dispatcher",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "config-formatter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "config-gateway",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-parser",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "config-resolver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "config-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "crypto-archiver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "crypto-bridge",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-builder",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "crypto-cache",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "crypto-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "crypto-client",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "crypto-collector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-compiler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "crypto-connector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-converter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-dashboard",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "crypto-dispatcher",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "crypto-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "crypto-formatter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-gateway",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-indexer",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-loader",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "crypto-monitor",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "crypto-parser",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "crypto-resolver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "custom-adapter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "custom-agent",
+      "reasons": [
+        "missing_eval",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "custom-analyzer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "custom-archiver",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "custom-bridge",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "custom-cache",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "custom-checker",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "custom-client",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "custom-compiler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "custom-dashboard",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "custom-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "custom-formatter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "custom-indexer",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "custom-loader",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "custom-monitor",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "custom-parser",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dedicated-adapter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dedicated-agent",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "dedicated-analyzer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dedicated-archiver",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "dedicated-bridge",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "dedicated-builder",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dedicated-cache",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-checker",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "dedicated-client",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-collector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "dedicated-connector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dedicated-converter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-dashboard",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "dedicated-dispatcher",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-exporter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-formatter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-gateway",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-indexer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-loader",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-monitor",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dedicated-parser",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dedicated-resolver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "delta-adapter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "delta-agent",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "delta-analyzer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "delta-archiver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "delta-bridge",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "delta-builder",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "delta-cache",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "delta-checker",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "delta-compiler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-connector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-converter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-dashboard",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-dispatcher",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-formatter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-gateway",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-monitor",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "delta-resolver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "delta-scheduler",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "distributed-agent",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "distributed-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "distributed-cache",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "distributed-checker",
+      "reasons": [
+        "missing_eval",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-client",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "distributed-collector",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-compiler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "distributed-connector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-converter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-dashboard",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "distributed-dispatcher",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-formatter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "distributed-gateway",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-indexer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-loader",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "distributed-monitor",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "distributed-parser",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "distributed-scheduler",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dynamic-agent",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-analyzer",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-archiver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dynamic-cache",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dynamic-checker",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "dynamic-client",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-collector",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "dynamic-connector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-converter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "dynamic-dashboard",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "dynamic-indexer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-loader",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "dynamic-parser",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "dynamic-resolver",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "dynamic-scheduler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "edge-adapter",
+      "reasons": [
+        "missing_docs",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "edge-agent",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "edge-bridge",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "edge-builder",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "edge-cache",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "edge-checker",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "edge-collector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "edge-compiler",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "edge-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "edge-converter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "edge-dashboard",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "edge-dispatcher",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "edge-formatter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "edge-gateway",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "edge-indexer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "edge-loader",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "edge-monitor",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "edge-parser",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "edge-resolver",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "edge-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "elastic-analyzer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-bridge",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-builder",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "elastic-cache",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "elastic-checker",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-client",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "elastic-collector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "elastic-converter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "elastic-dispatcher",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "elastic-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "elastic-formatter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-gateway",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "elastic-indexer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "elastic-loader",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-monitor",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "elastic-parser",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "elastic-resolver",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "elastic-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-adapter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-agent",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-analyzer",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-archiver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-builder",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-cache",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-checker",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "embedded-collector",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-connector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-converter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-dispatcher",
+      "reasons": [
+        "missing_docs",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-formatter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "embedded-gateway",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-indexer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "embedded-loader",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-monitor",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "embedded-parser",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-resolver",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "embedded-scheduler",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "event-adapter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "event-agent",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "event-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "event-archiver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "event-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "event-cache",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "event-checker",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "event-collector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "event-connector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "event-converter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "event-dashboard",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "event-exporter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "event-formatter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "event-gateway",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "event-indexer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "event-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "event-parser",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "event-scheduler",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "fast-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "fast-archiver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "fast-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "fast-builder",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "fast-cache",
+      "reasons": [
+        "missing_docs"
+      ]
+    },
+    {
+      "task": "fast-client",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "fast-collector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "fast-compiler",
+      "reasons": [
+        "missing_docs"
+      ]
+    },
+    {
+      "task": "fast-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "fast-converter",
+      "reasons": [
+        "missing_eval",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "fast-dashboard",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "fast-exporter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "fast-formatter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "fast-indexer",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "fast-loader",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "fast-parser",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "fast-scheduler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "federated-agent",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "federated-analyzer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "federated-archiver",
+      "reasons": [
+        "missing_docs"
+      ]
+    },
+    {
+      "task": "federated-builder",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "federated-cache",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-checker",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "federated-client",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-compiler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "federated-connector",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "federated-converter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "federated-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-exporter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-formatter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-gateway",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-monitor",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-parser",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-resolver",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "federated-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-adapter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "flexible-analyzer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "flexible-archiver",
+      "reasons": [
+        "missing_docs",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "flexible-builder",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-cache",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-client",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-collector",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-compiler",
+      "reasons": [
+        "missing_docs",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "flexible-connector",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-converter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "flexible-exporter",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "flexible-formatter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "flexible-gateway",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-indexer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "flexible-parser",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "flexible-resolver",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "graph-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "graph-agent",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "graph-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "graph-archiver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "graph-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "graph-builder",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "graph-cache",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "graph-checker",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "graph-collector",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "graph-compiler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "graph-converter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "graph-dashboard",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "graph-dispatcher",
+      "reasons": [
+        "missing_docs",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "graph-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "graph-formatter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "graph-indexer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "graph-loader",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "graph-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "graph-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "hybrid-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "hybrid-agent",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "hybrid-analyzer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "hybrid-archiver",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "hybrid-collector",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "hybrid-compiler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "hybrid-converter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "hybrid-dispatcher",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "hybrid-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "hybrid-gateway",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "hybrid-indexer",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "hybrid-scheduler",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "incremental-adapter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-agent",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "incremental-archiver",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-bridge",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-checker",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-client",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-collector",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-converter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "incremental-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "incremental-formatter",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "incremental-gateway",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-indexer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-monitor",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "incremental-parser",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-resolver",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "incremental-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-agent",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "interactive-analyzer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-builder",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-cache",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "interactive-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-compiler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-connector",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "interactive-converter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "interactive-dashboard",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "interactive-exporter",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "interactive-formatter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-gateway",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "interactive-indexer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-loader",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "interactive-monitor",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "interactive-parser",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "interactive-resolver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "interactive-scheduler",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "lightweight-adapter",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "lightweight-agent",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "lightweight-bridge",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "lightweight-builder",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "lightweight-cache",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "lightweight-checker",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "lightweight-collector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "lightweight-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "lightweight-dashboard",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "lightweight-exporter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "lightweight-formatter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "lightweight-gateway",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "lightweight-indexer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "lightweight-loader",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "lightweight-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "lightweight-parser",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "lightweight-resolver",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "lightweight-scheduler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "local-agent",
+      "reasons": [
+        "missing_eval",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "local-archiver",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "local-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "local-builder",
+      "reasons": [
+        "missing_eval",
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "local-cache",
+      "reasons": [
+        "missing_eval",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "local-checker",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "local-client",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "local-compiler",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "local-converter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "local-dispatcher",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "local-exporter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "local-formatter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "local-gateway",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "local-loader",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "local-parser",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "local-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-adapter",
+      "reasons": [
+        "missing_eval",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-agent",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "modular-analyzer",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-archiver",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "modular-bridge",
+      "reasons": [
+        "missing_eval",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "modular-builder",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "modular-checker",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-client",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-collector",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "modular-exporter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "modular-gateway",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "modular-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-parser",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-resolver",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "modular-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "multi-adapter",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "multi-agent",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-analyzer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-archiver",
+      "reasons": [
+        "missing_eval",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-bridge",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "multi-builder",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "multi-cache",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "multi-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-client",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "multi-collector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-compiler",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "multi-converter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-dashboard",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "multi-dispatcher",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-exporter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-formatter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "multi-loader",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "multi-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "multi-parser",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "multi-resolver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-adapter",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "near-bridge",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-builder",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-cache",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-checker",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-client",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-collector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-compiler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-connector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-converter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-dashboard",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-dispatcher",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "near-exporter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-formatter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-gateway",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "near-loader",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-monitor",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-parser",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "near-scheduler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-adapter",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "offline-agent",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-analyzer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-archiver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "offline-bridge",
+      "reasons": [
+        "missing_docs",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-builder",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-cache",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "offline-checker",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "offline-collector",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "offline-compiler",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "offline-connector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-converter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "offline-exporter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "offline-formatter",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "offline-gateway",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "offline-indexer",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "offline-loader",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "offline-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "offline-parser",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "offline-scheduler",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "parallel-adapter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-agent",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-analyzer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "parallel-bridge",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-builder",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-cache",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-client",
+      "reasons": [
+        "missing_docs"
+      ]
+    },
+    {
+      "task": "parallel-collector",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-compiler",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "parallel-dashboard",
+      "reasons": [
+        "missing_eval",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "parallel-dispatcher",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "parallel-exporter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "parallel-formatter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-indexer",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "parallel-resolver",
+      "reasons": [
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "parallel-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "persistent-agent",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "persistent-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "persistent-checker",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "persistent-collector",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "persistent-compiler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "persistent-dashboard",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "persistent-dispatcher",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "persistent-exporter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "persistent-formatter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "persistent-gateway",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "persistent-loader",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "persistent-monitor",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "persistent-parser",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "persistent-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-adapter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "portable-agent",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "portable-analyzer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-cache",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-client",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-collector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-compiler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "portable-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-dispatcher",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "portable-exporter",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "portable-formatter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "portable-gateway",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-indexer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-loader",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-parser",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "portable-resolver",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "portable-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-agent",
+      "reasons": [
+        "missing_eval",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-analyzer",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "real-archiver",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-builder",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "real-cache",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "real-checker",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "real-client",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "real-collector",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "real-connector",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "real-dashboard",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "real-dispatcher",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "real-exporter",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-formatter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-gateway",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "real-indexer",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-loader",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "real-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-resolver",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "real-scheduler",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "remote-adapter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "remote-analyzer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "remote-archiver",
+      "reasons": [
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "remote-builder",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "remote-checker",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "remote-connector",
+      "reasons": [
+        "missing_eval"
+      ]
+    },
+    {
+      "task": "remote-dashboard",
+      "reasons": [
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "remote-formatter",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "remote-gateway",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "remote-indexer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "remote-loader",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "remote-monitor",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "remote-parser",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "remote-resolver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "remote-scheduler",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "secure-adapter",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "secure-agent",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-analyzer",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-archiver",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "secure-bridge",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-builder",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "secure-cache",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "secure-checker",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-client",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "secure-collector",
+      "reasons": [
+        "low_test_pass",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "secure-connector",
+      "reasons": [
+        "missing_eval",
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "secure-converter",
+      "reasons": [
+        "stale_commit",
+        "owner_mismatch"
+      ]
+    },
+    {
+      "task": "secure-dispatcher",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-exporter",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-formatter",
+      "reasons": [
+        "stale_commit",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "secure-gateway",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "secure-indexer",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-loader",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass",
+        "status_not_implemented"
+      ]
+    },
+    {
+      "task": "secure-monitor",
+      "reasons": [
+        "stale_commit",
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-parser",
+      "reasons": [
+        "low_test_pass"
+      ]
+    },
+    {
+      "task": "secure-resolver",
+      "reasons": [
+        "stale_commit"
+      ]
+    },
+    {
+      "task": "secure-scheduler",
+      "reasons": [
+        "status_not_implemented"
+      ]
+    }
+  ]
+}
