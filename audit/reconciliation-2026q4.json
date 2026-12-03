@@ -1,0 +1,537 @@
+{
+  "tasks": [
+    {
+      "task_name": "account-sync",
+      "implementor": "lueyang-dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "activity-feed",
+      "implementor": "lueyang-dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "address-book",
+      "implementor": "lueyang-dev",
+      "repo_status": "implementing",
+      "notion_status": "implemented",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "PREMATURE_IMPLEMENTED"
+    },
+    {
+      "task_name": "analytics-dashboard",
+      "implementor": "lueyang-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "api-gateway",
+      "implementor": "lueyang-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "asset-optimizer",
+      "implementor": "lueyang-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "attendance-tracker",
+      "implementor": "yuzhen-dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "audio-converter",
+      "implementor": "yuzhen-dev",
+      "repo_status": "implementing",
+      "notion_status": null,
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "MISSING_IN_NOTION"
+    },
+    {
+      "task_name": "audit-logger",
+      "implementor": "yuzhen-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "auth-service",
+      "implementor": "yuzhen-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "backup-utility",
+      "implementor": "yuzhen-dev",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "solution/main.py"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "barcode-scanner",
+      "implementor": "zhaochen",
+      "repo_status": "implementing",
+      "notion_status": "implemented",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "PREMATURE_IMPLEMENTED"
+    },
+    {
+      "task_name": "batch-processor",
+      "implementor": "zhaochen",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "blog-engine",
+      "implementor": "zhaochen",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "booking-system",
+      "implementor": "zhaochen",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "cache-warmer",
+      "implementor": "zhaochen",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "calendar-sync",
+      "implementor": "zhaochen",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "solution/main.py"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "canvas-automation",
+      "implementor": "yuxuan-dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "chat-bot",
+      "implementor": "yuxuan-dev",
+      "repo_status": "implementing",
+      "notion_status": "implemented",
+      "missing_required_files": [
+        "evaluation/main.py",
+        "README.md"
+      ],
+      "verdict": "PREMATURE_IMPLEMENTED"
+    },
+    {
+      "task_name": "cms-builder",
+      "implementor": "yuxuan-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "code-reviewer",
+      "implementor": "yuxuan-dev",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "files/data.json"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "comment-moderator",
+      "implementor": "haoze",
+      "repo_status": "implementing",
+      "notion_status": null,
+      "missing_required_files": [
+        "solution/main.py"
+      ],
+      "verdict": "MISSING_IN_NOTION"
+    },
+    {
+      "task_name": "contact-manager",
+      "implementor": "haoze",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "content-scheduler",
+      "implementor": "haoze",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "coupon-manager",
+      "implementor": "haoze",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "csv-exporter",
+      "implementor": "haoze",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "solution/main.py"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "currency-converter",
+      "implementor": "xiaochen_dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "customer-portal",
+      "implementor": "xiaochen_dev",
+      "repo_status": "implementing",
+      "notion_status": "implemented",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "PREMATURE_IMPLEMENTED"
+    },
+    {
+      "task_name": "data-validator",
+      "implementor": "xiaochen_dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "deal-manager",
+      "implementor": "xiaochen_dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "deployment-tool",
+      "implementor": "xiaochen_dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "document-parser",
+      "implementor": "xiaochen_dev",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "email-campaign",
+      "implementor": "junxian_dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "error-tracker",
+      "implementor": "junxian_dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "expense-tracker",
+      "implementor": "junxian_dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "feedback-collector",
+      "implementor": "junxian_dev",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "file-manager",
+      "implementor": "gyy",
+      "repo_status": "implementing",
+      "notion_status": "implemented",
+      "missing_required_files": [
+        "evaluation/main.py",
+        "files/data.json"
+      ],
+      "verdict": "PREMATURE_IMPLEMENTED"
+    },
+    {
+      "task_name": "form-builder",
+      "implementor": "gyy",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "image-processor",
+      "implementor": "gyy",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "inventory-tracker",
+      "implementor": "gyy",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "invoice-generator",
+      "implementor": "gyy",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "solution/main.py"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "lead-tracker",
+      "implementor": "junteng_dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "load-balancer",
+      "implementor": "junteng_dev",
+      "repo_status": "implementing",
+      "notion_status": "implemented",
+      "missing_required_files": [
+        "evaluation/main.py",
+        "README.md"
+      ],
+      "verdict": "PREMATURE_IMPLEMENTED"
+    },
+    {
+      "task_name": "location-tracker",
+      "implementor": "junteng_dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "log-analyzer",
+      "implementor": "junteng_dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "markdown-converter",
+      "implementor": "junteng_dev",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "solution/main.py"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "migration-script",
+      "implementor": "wenshuo-dev",
+      "repo_status": "implementing",
+      "notion_status": null,
+      "missing_required_files": [
+        "solution/main.py"
+      ],
+      "verdict": "MISSING_IN_NOTION"
+    },
+    {
+      "task_name": "monitoring-agent",
+      "implementor": "wenshuo-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "notification-service",
+      "implementor": "wenshuo-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "order-processor",
+      "implementor": "wenshuo-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "payment-processor",
+      "implementor": "wenshuo-dev",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "pdf-processor",
+      "implementor": "fan-dev",
+      "repo_status": "implemented",
+      "notion_status": "implementing",
+      "missing_required_files": [],
+      "verdict": "STALE_IMPLEMENTING"
+    },
+    {
+      "task_name": "price-tracker",
+      "implementor": "fan-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "queue-manager",
+      "implementor": "fan-dev",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "recommendation-engine",
+      "implementor": "fan-dev",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "evaluation/main.py",
+        "README.md"
+      ],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "report-generator",
+      "implementor": "lv",
+      "repo_status": "implementing",
+      "notion_status": "implemented",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "PREMATURE_IMPLEMENTED"
+    },
+    {
+      "task_name": "search-engine",
+      "implementor": "lv",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "shipment-tracker",
+      "implementor": "lv",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "social-publisher",
+      "implementor": "lv",
+      "repo_status": "implemented",
+      "notion_status": "implemented",
+      "missing_required_files": [],
+      "verdict": "OK"
+    },
+    {
+      "task_name": "workflow-automation",
+      "implementor": "lv",
+      "repo_status": "implementing",
+      "notion_status": "implementing",
+      "missing_required_files": [
+        "README.md"
+      ],
+      "verdict": "OK"
+    }
+  ],
+  "notion_orphans": [
+    {
+      "task_name": "legacy-import-tool",
+      "implementor": "lv",
+      "notion_status": "implemented"
+    }
+  ]
+}
